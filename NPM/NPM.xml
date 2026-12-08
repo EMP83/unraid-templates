@@ -3,7 +3,7 @@
   <Name>NPM</Name>
   <Repository>jc21/nginx-proxy-manager:latest</Repository>
   <Registry>https://hub.docker.com/r/jc21/nginx-proxy-manager</Registry>
-  <Network>homelab</Network>
+  <Network>bridge</Network>
   <ExtraNetworks/>
   <MyIP/>
   <MyMAC/>
