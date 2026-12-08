@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>NPM</Name>
+  <Repository>jc21/nginx-proxy-manager:latest</Repository>
+  <Registry>https://hub.docker.com/r/jc21/nginx-proxy-manager</Registry>
+  <Network>homelab</Network>
+  <ExtraNetworks/>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project>https://nginxproxymanager.com/</Project>
+  <ReadMe/>
+  <Overview>This project comes as a pre-built Docker image that enables you to easily forward to your websites running at home or otherwise, including free SSL, without having to know too much about Nginx or Letsencrypt.&#13;
+&#13;
+Default login:&#13;
+admin@example.com&#13;
+&#13;
+Password:&#13;
+changeme</Overview>
+  <Category>Tools:Utilities Other: Network:Web Network:Proxy Network:Management Network:Other</Category>
+  <WebUI>http://[IP]:[PORT:1881]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/EMP83/unraid-templates/master/Nginx-Proxy-Manager/Nginx-Proxy-Manager.xml</TemplateURL>
+  <Icon>https://cdn.jsdelivr.net/gh/selfhst/icons/png/nginx-proxy-manager.png</Icon>
+  <ExtraParams>--no-healthcheck --restart unless-stopped --hostname NPM</ExtraParams>
+  <PostArgs/>
+  <CPUset/>
+  <Memory/>
+  <DateInstalled>1796744516</DateInstalled>
+  <DonateText>If you like my work please consider Donating.</DonateText>
+  <DonateLink>https://www.paypal.me/marcgutt</DonateLink>
+  <Requires/>
+  <Config Name="WebUI" Target="81" Default="" Mode="tcp" Description="WebUI Port." Type="Port" Display="always" Required="false" Mask="false">1881</Config>
+  <Config Name="HTTP Port" Target="80" Default="" Mode="tcp" Description="Open port 80 in your router and redirect it to the IP address of this server and port 1880" Type="Port" Display="always" Required="false" Mask="false">1880</Config>
+  <Config Name="HTTPS Port" Target="443" Default="" Mode="tcp" Description="Open port 443 in your router and redirect it to the IP address of this server and port 18443" Type="Port" Display="always" Required="false" Mask="false">18443</Config>
+  <Config Name="Data" Target="/data" Default="" Mode="rw" Description="Path to store Nginx Proxy Manager data." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/NMP/data/</Config>
+  <Config Name="Certificates" Target="/etc/letsencrypt" Default="" Mode="rw" Description="Path to store letsencrypt certificates." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/NMP/letsencrypt/</Config>
+  <Config Name="Error Logs" Target="/var/log" Default="" Mode="rw" Description="Path to store log files." Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/NMP/log/</Config>
+  <Config Name="Themes" Target="/etc/cont-init.d" Default="" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/NMP/themes/</Config>
+  <Config Name="Certbot Fix" Target="SKIP_CERTBOT_OWNERSHIP" Default="yes" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false">yes</Config>
+  <TailscaleStateDir/>
+</Container>
