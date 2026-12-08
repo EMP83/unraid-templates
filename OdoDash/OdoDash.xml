@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>OdoDash</Name>
+  <Repository>ghcr.io/moshiur-hridoy/ododash:latest</Repository>
+  <Registry/>
+  <Network>bridge</Network>
+  <ExtraNetworks/>
+  <MyIP/>
+  <MyMAC/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project>https://github.com/moshiur-hridoy/OdoDash</Project>
+  <ReadMe/>
+  <Overview/>
+  <Category>Productivity: Tools: Other:</Category>
+  <WebUI>https://ododash.dev</WebUI>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/moshiur-hridoy/OdoDash/refs/heads/ododash-release/app/static/icons/icon-512x512.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <Memory/>
+  <DateInstalled>1796746431</DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="UI Port " Target="5050" Default="5050" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">5050</Config>
+  <Config Name="Time-Zone" Target="TZ" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="PUID" Target="PUID" Default="1000" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">100</Config>
+  <Config Name="SECRET KEY" Target="SECRET_KEY" Default="" Mode="" Description="Set Secrer Key (openssl rand -hex 32). If left empty, OdoDash generates a key on first start and keeps it in the data volume." Type="Variable" Display="always" Required="true" Mask="false"/>
+  <Config Name="DATABASE URL" Target="DATABASE_URL" Default="sqlite:////app/data/may.db" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">sqlite:////app/data/may.db</Config>
+  <Config Name="UPLOAD FOLDER" Target="UPLOAD_FOLDER" Default="" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">/app/data/uploads</Config>
+  <Config Name="APP URL" Target="APP_URL" Default="" Mode="" Description="Optional: your public address, used in password reset emails (for example https://cars.example.com). Set it if you enable email resets." Type="Variable" Display="always" Required="false" Mask="false"/>
+  <Config Name="ADMIN PASSWORD" Target="ADMIN_PASSWORD" Default="" Mode="" Description="Optional: set a fixed admin password (default is auto-generated and shown in logs)" Type="Variable" Display="always" Required="false" Mask="false"/>
+  <TailscaleStateDir/>
+</Container>
